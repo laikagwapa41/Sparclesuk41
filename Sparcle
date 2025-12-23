@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sparcle | Support</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: #0f1115;
+      color: #ffffff;
+    }
+
+    header {
+      background: linear-gradient(135deg, #0f1115, #1b2a3a);
+      padding: 28px 20px;
+      text-align: center;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 36px;
+      letter-spacing: 2px;
+    }
+
+    header p {
+      margin-top: 6px;
+      color: #9bb7d4;
+    }
+
+    .container {
+      max-width: 1000px;
+      margin: auto;
+      padding: 32px 20px;
+    }
+
+    h2 {
+      margin-top: 0;
+    }
+
+    p {
+      color: #b3b3b3;
+      line-height: 1.6;
+    }
+
+    .card {
+      background: #181b22;
+      border-radius: 16px;
+      padding: 24px;
+      margin-bottom: 24px;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 14px 22px;
+      border-radius: 12px;
+      background: #3fa9f5;
+      color: #000;
+      text-decoration: none;
+      font-weight: 600;
+      margin-top: 12px;
+      margin-right: 10px;
+    }
+
+    .btn.secondary {
+      background: #ffffff;
+      color: #000;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 18px;
+    }
+
+    .topic {
+      background: #1f2430;
+      padding: 20px;
+      border-radius: 14px;
+    }
+
+    .topic h3 {
+      margin-top: 0;
+      margin-bottom: 6px;
+      color: #ffffff;
+    }
+
+    footer {
+      margin-top: 50px;
+      padding: 20px;
+      text-align: center;
+      font-size: 14px;
+      color: #777;
+      border-top: 1px solid #222;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <h1>SPARCLE</h1>
+    <p>Villas & Condo Rentals • Premium Property Support</p>
+  </header>
+
+  <div class="container">
+
+    <!-- INTRO -->
+    <div class="card">
+      <h2>Support Center</h2>
+      <p>
+        Welcome to Sparcle Support. We’re here to help you with villa and condo rentals,
+        bookings, payments, and property details.
+      </p>
+    </div>
+
+    <!-- CONTACT -->
+    <div class="card">
+      <h2>Contact Us</h2>
+      <p>
+        Need immediate assistance? Reach out to our support team.
+      </p>
+      <p><strong>Contact Person:</strong> Justin</p>
+      <p><strong>Phone / LINE:</strong> 092-2567-657</p>
+
+      <a href="tel:0922567657" class="btn">Call Now</a>
+      <a href="#" class="btn secondary">Chat on LINE</a>
+    </div>
+
+    <!-- SUPPORT TOPICS -->
+    <h2>How can we help?</h2>
+
+    <div class="grid">
+
+      <div class="topic">
+        <h3>Bookings & Availability</h3>
+        <p>Check villa and condo availability, modify or confirm reservations.</p>
+      </div>
+
+      <div class="topic">
+        <h3>Payments & Deposits</h3>
+        <p>Assistance with pricing, deposits, and payment confirmation.</p>
+      </div>
+
+      <div class="topic">
+        <h3>Check-in & Check-out</h3>
+        <p>Arrival instructions, access details, and house rules.</p>
+      </div>
+
+      <div class="topic">
+        <h3>Property Information</h3>
+        <p>Amenities, photos, locations, and rental policies.</p>
+      </div>
+
+      <div class="topic">
+        <h3>Long-term Rentals</h3>
+        <p>Monthly rentals, special rates, and custom arrangements.</p>
+      </div>
+
+      <div class="topic">
+        <h3>Other Inquiries</h3>
+        <p>Have a special request? Our team is happy to assist.</p>
+      </div>
+
+    </div>
+
+    <!-- FOOTER -->
+    <footer>
+      © 2025 Sparcle. All rights reserved.
+    </footer>
+
+  </div>
+
+</body>
+</html>
